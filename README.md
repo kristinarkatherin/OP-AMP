@@ -1,6 +1,6 @@
 # OP-AMP
-## REG NUM :
-## NAME :
+## REG NUM : 212226370001
+## NAME : Kristina R Katherin
 ## EPERRIMENT NO 5: Design a CMOS Operational Amplifier and find out the AC analysis.
 ## Aim:
 To design a CMOS Operational Amplifier and find out the AC analysis.
@@ -48,6 +48,8 @@ Net list and Run in the simulation window to start the Simulation.
 When simulation finishes, the DC, AC plots automatically will be popped up along file.
 
 ## Waveforms:
+<img width="1344" height="756" alt="5" src="https://github.com/user-attachments/assets/9d531496-19bb-4270-b5d8-2d48460163e7" />
+
 
 ## RESULT:
 The Design a CMOS Operational Amplifier and find out the AC analysis is performed.
